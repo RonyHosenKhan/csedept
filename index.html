@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Department of Computer Science & Engineering - University of Barishal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-sans bg-gradient-to-br from-pink-50 via-purple-50 to-blue-50 min-h-screen">
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-200 shadow-sm">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-4">
+                    <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-jQwIOaqWO1uZdMD2zubJBc73zJ4utY.png" alt="University Logo" class="h-12 w-12">
+                    <div>
+                        <h1 class="text-xl font-bold text-gray-800">CSE Department</h1>
+                        <p class="text-sm text-gray-600">University of Barishal</p>
+                    </div>
+                </div>
+                
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-blue-600 transition-colors">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-blue-600 transition-colors">About</a>
+                    <a href="#programs" class="text-gray-700 hover:text-blue-600 transition-colors">Programs</a>
+                    <a href="#faculty" class="text-gray-700 hover:text-blue-600 transition-colors">Faculty</a>
+                    <a href="#community" class="text-gray-700 hover:text-blue-600 transition-colors">Community</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-600 transition-colors">Contact</a>
+                </nav>
+
+                <button id="mobile-menu-btn" class="md:hidden p-2">
+                    <i class="fas fa-bars text-gray-700"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-200">
+        <div class="container mx-auto px-4 py-4 space-y-2">
+            <a href="#home" class="block py-2 text-gray-700 hover:text-blue-600">Home</a>
+            <a href="#about" class="block py-2 text-gray-700 hover:text-blue-600">About</a>
+            <a href="#programs" class="block py-2 text-gray-700 hover:text-blue-600">Programs</a>
+            <a href="#faculty" class="block py-2 text-gray-700 hover:text-blue-600">Faculty</a>
+            <a href="#community" class="block py-2 text-gray-700 hover:text-blue-600">Community</a>
+            <a href="#contact" class="block py-2 text-gray-700 hover:text-blue-600">Contact</a>
+        </div>
+    </div>
+
+    <!-- Image Banner -->
+    <section id="home" class="relative h-screen overflow-hidden">
+        <div class="absolute inset-0">
+            <img id="banner-image" src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/353638346.jpg-5lVrH9sB4u4PN5QxP0WZqjJRO13DIm.jpeg" alt="University Campus" class="w-full h-full object-cover transition-opacity duration-1000">
+            <div class="absolute inset-0 bg-black/40"></div>
+        </div>
+        
+        <div class="relative z-10 flex items-center justify-center h-full text-center text-white px-4">
+            <div class="max-w-4xl">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4 drop-shadow-lg">
+                    Department of <br>
+                    <span class="text-orange-400">Computer Science & Engineering</span>
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 drop-shadow-md">
+                    State-of-the-art facilities for hands-on programming experience
+                </p>
+            </div>
+        </div>
+
+        <!-- Navigation Arrows -->
+        <button id="prev-btn" class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white/20 hover:bg-white/30 text-white p-3 rounded-full transition-all duration-300">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button id="next-btn" class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white/20 hover:bg-white/30 text-white p-3 rounded-full transition-all duration-300">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+
+        <!-- Navigation Dots -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex space-x-2">
+            <button class="banner-dot w-3 h-3 rounded-full bg-white/50 hover:bg-white transition-all duration-300" data-index="0"></button>
+            <button class="banner-dot w-3 h-3 rounded-full bg-white/50 hover:bg-white transition-all duration-300" data-index="1"></button>
+            <button class="banner-dot w-3 h-3 rounded-full bg-white/50 hover:bg-white transition-all duration-300" data-index="2"></button>
+            <button class="banner-dot w-3 h-3 rounded-full bg-white/50 hover:bg-white transition-all duration-300" data-index="3"></button>
+        </div>
+    </section>
+
+    <!-- Welcome Message -->
+    <section id="about" class="py-16 bg-gradient-to-r from-blue-50 to-purple-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="bg-white rounded-2xl shadow-lg p-8 md:p-12">
+                    <div class="grid md:grid-cols-3 gap-8 items-center">
+                        <div class="md:col-span-1">
+                            <div class="relative">
+                                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/167271.jpg-U0h3UfCJP88YjXVQFRFcLwp3OLHTEs.jpeg" alt="Chairman" class="w-48 h-48 rounded-full mx-auto object-cover border-4 border-blue-200">
+                            </div>
+                        </div>
+                        <div class="md:col-span-2">
+                            <h2 class="text-3xl font-bold text-gray-800 mb-4">Welcome to CSE Department</h2>
+                            <p class="text-gray-600 mb-4 leading-relaxed">
+                                Welcome to the Department of Computer Science and Engineering at the University of Barishal. 
+                                Our department is committed to providing world-class education in computer science and engineering, 
+                                fostering innovation, and preparing students for successful careers in technology.
+                            </p>
+                            <p class="text-gray-600 mb-6 leading-relaxed">
+                                We offer comprehensive programs that combine theoretical knowledge with practical experience, 
+                                ensuring our graduates are well-prepared for the challenges of the modern tech industry.
+                            </p>
+                            <div class="border-l-4 border-blue-500 pl-4">
+                                <p class="font-semibold text-gray-800">Dr. Mohammad Rahman</p>
+                                <p class="text-gray-600">Chairman, Department of CSE</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Programs -->
+    <section id="programs" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Academic Programs</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Comprehensive curriculum designed to prepare students for successful careers in technology
+                </p>
+            </div>
+
+            <div class="max-w-6xl mx-auto">
+                <div class="bg-gradient-to-r from-blue-50 to-purple-50 rounded-2xl p-8 mb-8">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">Bachelor of Science in Computer Science & Engineering</h3>
+                    
+                    <div class="grid md:grid-cols-3 gap-6 mb-8">
+                        <div class="bg-white rounded-lg p-6 shadow-sm">
+                            <h4 class="text-lg font-semibold text-blue-600 mb-2">Program Overview</h4>
+                            <ul class="text-gray-600 space-y-1">
+                                <li>• Duration: 4 Years (8 Semesters)</li>
+                                <li>• Total Courses: 73</li>
+                                <li>• Total Credits: 164</li>
+                                <li>• Degree: B.Sc. in CSE</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="bg-white rounded-lg p-6 shadow-sm">
+                            <h4 class="text-lg font-semibold text-green-600 mb-2">Core Areas</h4>
+                            <ul class="text-gray-600 space-y-1">
+                                <li>• Programming & Algorithms</li>
+                                <li>• Data Structures</li>
+                                <li>• Database Systems</li>
+                                <li>• Software Engineering</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="bg-white rounded-lg p-6 shadow-sm">
+                            <h4 class="text-lg font-semibold text-purple-600 mb-2">Specializations</h4>
+                            <ul class="text-gray-600 space-y-1">
+                                <li>• Artificial Intelligence</li>
+                                <li>• Web Development</li>
+                                <li>• Mobile App Development</li>
+                                <li>• Cybersecurity</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-4 gap-4">
+                        <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+                            <h5 class="font-semibold text-blue-600">Semesters 1-2</h5>
+                            <p class="text-2xl font-bold text-gray-800">18</p>
+                            <p class="text-sm text-gray-600">Courses</p>
+                        </div>
+                        <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+                            <h5 class="font-semibold text-green-600">Semesters 3-4</h5>
+                            <p class="text-2xl font-bold text-gray-800">19</p>
+                            <p class="text-sm text-gray-600">Courses</p>
+                        </div>
+                        <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+                            <h5 class="font-semibold text-purple-600">Semesters 5-6</h5>
+                            <p class="text-2xl font-bold text-gray-800">18</p>
+                            <p class="text-sm text-gray-600">Courses</p>
+                        </div>
+                        <div class="bg-white rounded-lg p-4 text-center shadow-sm">
+                            <h5 class="font-semibold text-orange-600">Semesters 7-8</h5>
+                            <p class="text-2xl font-bold text-gray-800">18</p>
+                            <p class="text-sm text-gray-600">Courses</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Faculty -->
+    <section id="faculty" class="py-16 bg-gradient-to-r from-purple-50 to-pink-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Our Faculty</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Experienced educators and researchers dedicated to student success
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Faculty Member 1 -->
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="text-center mb-4">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/6606-male-user-d4vdD83qmmaPTucJOnA0tT5ih5A0nR.png" alt="Faculty" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                        <h3 class="text-xl font-bold text-gray-800">Dr. Mohammad Rahman</h3>
+                        <p class="text-blue-600 font-medium">Professor & Chairman</p>
+                    </div>
+                    <div class="space-y-2 text-sm text-gray-600">
+                        <p><i class="fas fa-envelope text-blue-500 mr-2"></i>chairman.cse@bu.ac.bd</p>
+                        <p><i class="fas fa-phone text-green-500 mr-2"></i>+880-431-2345</p>
+                        <p><i class="fas fa-graduation-cap text-purple-500 mr-2"></i>PhD in Computer Science</p>
+                    </div>
+                </div>
+
+                <!-- Faculty Member 2 -->
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="text-center mb-4">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/6606-male-user-d4vdD83qmmaPTucJOnA0tT5ih5A0nR.png" alt="Faculty" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                        <h3 class="text-xl font-bold text-gray-800">Md Samsuddoha</h3>
+                        <p class="text-blue-600 font-medium">Assistant Professor</p>
+                    </div>
+                    <div class="space-y-2 text-sm text-gray-600">
+                        <p><i class="fas fa-envelope text-blue-500 mr-2"></i>sams.csebu@gmail.com</p>
+                        <p><i class="fas fa-phone text-green-500 mr-2"></i>+8801737-349075</p>
+                        <p><i class="fas fa-code text-orange-500 mr-2"></i>Web Development & Frontend</p>
+                    </div>
+                </div>
+
+                <!-- Faculty Member 3 -->
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="text-center mb-4">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/6606-male-user-d4vdD83qmmaPTucJOnA0tT5ih5A0nR.png" alt="Faculty" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                        <h3 class="text-xl font-bold text-gray-800">Dr. Sarah Ahmed</h3>
+                        <p class="text-blue-600 font-medium">Associate Professor</p>
+                    </div>
+                    <div class="space-y-2 text-sm text-gray-600">
+                        <p><i class="fas fa-envelope text-blue-500 mr-2"></i>sarah.cse@bu.ac.bd</p>
+                        <p><i class="fas fa-phone text-green-500 mr-2"></i>+880-431-2347</p>
+                        <p><i class="fas fa-brain text-pink-500 mr-2"></i>Artificial Intelligence</p>
+                    </div>
+                </div>
+
+                <!-- Faculty Member 4 -->
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="text-center mb-4">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/6606-male-user-d4vdD83qmmaPTucJOnA0tT5ih5A0nR.png" alt="Faculty" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                        <h3 class="text-xl font-bold text-gray-800">Prof. Karim Hassan</h3>
+                        <p class="text-blue-600 font-medium">Professor</p>
+                    </div>
+                    <div class="space-y-2 text-sm text-gray-600">
+                        <p><i class="fas fa-envelope text-blue-500 mr-2"></i>karim.cse@bu.ac.bd</p>
+                        <p><i class="fas fa-phone text-green-500 mr-2"></i>+880-431-2348</p>
+                        <p><i class="fas fa-database text-blue-500 mr-2"></i>Database Systems</p>
+                    </div>
+                </div>
+
+                <!-- Faculty Member 5 -->
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="text-center mb-4">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/6606-male-user-d4vdD83qmmaPTucJOnA0tT5ih5A0nR.png" alt="Faculty" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                        <h3 class="text-xl font-bold text-gray-800">Dr. Fatima Khan</h3>
+                        <p class="text-blue-600 font-medium">Assistant Professor</p>
+                    </div>
+                    <div class="space-y-2 text-sm text-gray-600">
+                        <p><i class="fas fa-envelope text-blue-500 mr-2"></i>fatima.cse@bu.ac.bd</p>
+                        <p><i class="fas fa-phone text-green-500 mr-2"></i>+880-431-2349</p>
+                        <p><i class="fas fa-shield-alt text-red-500 mr-2"></i>Cybersecurity</p>
+                    </div>
+                </div>
+
+                <!-- Faculty Member 6 -->
+                <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div class="text-center mb-4">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/6606-male-user-d4vdD83qmmaPTucJOnA0tT5ih5A0nR.png" alt="Faculty" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                        <h3 class="text-xl font-bold text-gray-800">Mr. Ahmed Ali</h3>
+                        <p class="text-blue-600 font-medium">Lecturer</p>
+                    </div>
+                    <div class="space-y-2 text-sm text-gray-600">
+                        <p><i class="fas fa-envelope text-blue-500 mr-2"></i>ahmed.cse@bu.ac.bd</p>
+                        <p><i class="fas fa-phone text-green-500 mr-2"></i>+880-431-2350</p>
+                        <p><i class="fas fa-mobile-alt text-green-500 mr-2"></i>Mobile App Development</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Groups -->
+    <section id="community" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Join Our Community</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Connect with fellow students and stay updated with department activities
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Programming Club -->
+                <div class="bg-gradient-to-br from-blue-50 to-purple-50 rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+                    <div class="text-center mb-6">
+                        <div class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fab fa-facebook-f text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Programming Club</h3>
+                        <p class="text-gray-600 mb-4">Join our programming community for coding challenges, workshops, and tech discussions.</p>
+                        <p class="text-sm text-blue-600 font-medium">500+ Members</p>
+                    </div>
+                    <a href="https://www.facebook.com/groups/programmingclub.csebu" target="_blank" 
+                       class="block w-full bg-blue-500 hover:bg-blue-600 text-white font-semibold py-3 px-6 rounded-lg text-center transition-colors duration-300">
+                        Join Group
+                    </a>
+                </div>
+
+                <!-- Students' Welfare Association -->
+                <div class="bg-gradient-to-br from-green-50 to-blue-50 rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+                    <div class="text-center mb-6">
+                        <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fab fa-facebook-f text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">Students' Welfare Association</h3>
+                        <p class="text-gray-600 mb-4">Official student welfare group for academic support and student activities.</p>
+                        <p class="text-sm text-green-600 font-medium">800+ Members</p>
+                    </div>
+                    <a href="https://www.facebook.com/groups/1563416103893522" target="_blank" 
+                       class="block w-full bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-6 rounded-lg text-center transition-colors duration-300">
+                        Join Group
+                    </a>
+                </div>
+
+                <!-- CSE Family -->
+                <div class="bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl p-8 shadow-lg hover:shadow-xl transition-all duration-300">
+                    <div class="text-center mb-6">
+                        <div class="w-16 h-16 bg-purple-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fab fa-facebook-f text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-2">CSE Family</h3>
+                        <p class="text-gray-600 mb-4">Connect with CSE alumni, current students, and faculty members in our family group.</p>
+                        <p class="text-sm text-purple-600 font-medium">1200+ Members</p>
+                    </div>
+                    <a href="https://www.facebook.com/groups/464917290605590" target="_blank" 
+                       class="block w-full bg-purple-500 hover:bg-purple-600 text-white font-semibold py-3 px-6 rounded-lg text-center transition-colors duration-300">
+                        Join Group
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-jQwIOaqWO1uZdMD2zubJBc73zJ4utY.png" alt="University Logo" class="h-10 w-10">
+                        <div>
+                            <h3 class="text-xl font-bold">CSE Department</h3>
+                            <p class="text-gray-400 text-sm">University of Barishal</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed">
+                        Empowering the next generation of computer scientists and engineers through innovative education and cutting-edge research.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Contact Information</h4>
+                    <div class="space-y-3 text-gray-400">
+                        <p><i class="fas fa-map-marker-alt mr-3 text-blue-400"></i>University of Barishal, Barishal-8254, Bangladesh</p>
+                        <p><i class="fas fa-phone mr-3 text-green-400"></i>+880-431-2345</p>
+                        <p><i class="fas fa-envelope mr-3 text-red-400"></i>cse@bu.ac.bd</p>
+                        <p><i class="fas fa-globe mr-3 text-purple-400"></i>www.bu.ac.bd/cse</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <div class="space-y-2">
+                        <a href="#home" class="block text-gray-400 hover:text-white transition-colors">Home</a>
+                        <a href="#about" class="block text-gray-400 hover:text-white transition-colors">About</a>
+                        <a href="#programs" class="block text-gray-400 hover:text-white transition-colors">Programs</a>
+                        <a href="#faculty" class="block text-gray-400 hover:text-white transition-colors">Faculty</a>
+                        <a href="#community" class="block text-gray-400 hover:text-white transition-colors">Community</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Department of Computer Science & Engineering, University of Barishal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
